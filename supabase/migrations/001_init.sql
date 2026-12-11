@@ -83,17 +83,26 @@ alter table public.leads enable row level security;
 alter table public.followups enable row level security;
 alter table public.activities enable row level security;
 
--- Permissive policies for authenticated users (adjust for production)
-create policy "Allow authenticated read companies" on public.companies for select to authenticated using (true);
-create policy "Allow authenticated write companies" on public.companies for all to authenticated using (true) with check (true);
+-- Permissive demo policies (anon + authenticated). Tighten for production with user-scoped auth.
+create policy "Allow read companies" on public.companies for select to anon, authenticated using (true);
+create policy "Allow write companies" on public.companies for insert to anon, authenticated with check (true);
+create policy "Allow update companies" on public.companies for update to anon, authenticated using (true) with check (true);
+create policy "Allow delete companies" on public.companies for delete to anon, authenticated using (true);
 
-create policy "Allow authenticated read leads" on public.leads for select to authenticated using (true);
-create policy "Allow authenticated write leads" on public.leads for all to authenticated using (true) with check (true);
+create policy "Allow read leads" on public.leads for select to anon, authenticated using (true);
+create policy "Allow write leads" on public.leads for insert to anon, authenticated with check (true);
+create policy "Allow update leads" on public.leads for update to anon, authenticated using (true) with check (true);
+create policy "Allow delete leads" on public.leads for delete to anon, authenticated using (true);
 
-create policy "Allow authenticated read followups" on public.followups for select to authenticated using (true);
-create policy "Allow authenticated write followups" on public.followups for all to authenticated using (true) with check (true);
+create policy "Allow read followups" on public.followups for select to anon, authenticated using (true);
+create policy "Allow write followups" on public.followups for insert to anon, authenticated with check (true);
+create policy "Allow update followups" on public.followups for update to anon, authenticated using (true) with check (true);
+create policy "Allow delete followups" on public.followups for delete to anon, authenticated using (true);
 
-create policy "Allow authenticated read activities" on public.activities for select to authenticated using (true);
-create policy "Allow authenticated write activities" on public.activities for all to authenticated using (true) with check (true);
+create policy "Allow read activities" on public.activities for select to anon, authenticated using (true);
+create policy "Allow write activities" on public.activities for insert to anon, authenticated with check (true);
+create policy "Allow update activities" on public.activities for update to anon, authenticated using (true) with check (true);
+create policy "Allow delete activities" on public.activities for delete to anon, authenticated using (true);
 
 -- Service role bypasses RLS by default in Supabase.
+
