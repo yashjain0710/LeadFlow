@@ -1,0 +1,53 @@
+declare module "lucide-react" {
+  import * as React from "react";
+  export interface LucideProps extends React.SVGProps<SVGSVGElement> {
+    size?: number | string;
+    strokeWidth?: number | string;
+    absoluteStrokeWidth?: boolean;
+  }
+  export type LucideIcon = React.ForwardRefExoticComponent<LucideProps & React.RefAttributes<SVGSVGElement>>;
+  export const Activity: LucideIcon;
+  export const AlertCircle: LucideIcon;
+  export const ArrowUpDown: LucideIcon;
+  export const ArrowUpRight: LucideIcon;
+  export const BarChart3: LucideIcon;
+  export const Bell: LucideIcon;
+  export const Building: LucideIcon;
+  export const Building2: LucideIcon;
+  export const Calendar: LucideIcon;
+  export const CalendarClock: LucideIcon;
+  export const Check: LucideIcon;
+  export const CheckCircle2: LucideIcon;
+  export const ChevronLeft: LucideIcon;
+  export const ChevronRight: LucideIcon;
+  export const Clock: LucideIcon;
+  export const Database: LucideIcon;
+  export const Filter: LucideIcon;
+  export const Globe: LucideIcon;
+  export const GripVertical: LucideIcon;
+  export const IndianRupee: LucideIcon;
+  export const Info: LucideIcon;
+  export const KanbanSquare: LucideIcon;
+  export const LayoutDashboard: LucideIcon;
+  export const Mail: LucideIcon;
+  export const MapPin: LucideIcon;
+  export const Menu: LucideIcon;
+  export const MoreHorizontal: LucideIcon;
+  export const Pencil: LucideIcon;
+  export const Phone: LucideIcon;
+  export const Plus: LucideIcon;
+  export const Save: LucideIcon;
+  export const Search: LucideIcon;
+  export const Settings: LucideIcon;
+  export const Shield: LucideIcon;
+  export const Sparkles: LucideIcon;
+  export const Target: LucideIcon;
+  export const Trash2: LucideIcon;
+  export const TrendingUp: LucideIcon;
+  export const Trophy: LucideIcon;
+  export const User: LucideIcon;
+  export const UserPlus: LucideIcon;
+  export const Users: LucideIcon;
+  export const X: LucideIcon;
+  export const XCircle: LucideIcon;
+}
